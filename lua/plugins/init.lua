@@ -16,7 +16,7 @@ return {
 				},
 			})
 
-			vim.lsp.config("vtsls", {
+			vim.lsp.config("ts_ls", {
 				capabilities = capabilities,
 			})
 
@@ -59,7 +59,7 @@ return {
 
 			vim.lsp.enable({
 				"lua_ls",
-				"vtsls",
+				"ts_ls",
 				"pyright",
 				"ruff",
 				"tailwindcss",

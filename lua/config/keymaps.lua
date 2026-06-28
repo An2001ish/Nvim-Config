@@ -54,3 +54,18 @@ vim.keymap.set("n", "<leader>dm", function()
 	vim.cmd("delmarks A-Z")
 	vim.notify("Marks cleared")
 end, { desc = "Clear marks" })
+
+--select full screen content
+vim.keymap.set("n", "<leader>mm", "ggVG")
+
+--organize imports
+vim.keymap.set("n", "<leader>oi", function()
+	vim.lsp.buf.code_action({
+		context = {
+			only = { "source.organizeImports" },
+			diagnostics = {},
+		},
+		apply = true,
+		vim.notify("Imports Organized!"),
+	})
+end, { desc = "Organize Imports" })
