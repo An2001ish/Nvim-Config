@@ -55,8 +55,11 @@ vim.keymap.set("n", "<leader>dm", function()
 	vim.notify("Marks cleared")
 end, { desc = "Clear marks" })
 
+--select full and yank screen content
+vim.keymap.set("n", "<leader>yy", "ggVGy", { desc = "Yank entire buffer" })
+
 --select full screen content
-vim.keymap.set("n", "<leader>mm", "ggVG")
+vim.keymap.set("n", "<leader>mm", "ggVG", { desc = "Select entire buffer" })
 
 --organize imports
 vim.keymap.set("n", "<leader>oi", function()
@@ -66,6 +69,15 @@ vim.keymap.set("n", "<leader>oi", function()
 			diagnostics = {},
 		},
 		apply = true,
-		vim.notify("Imports Organized!"),
 	})
 end, { desc = "Organize Imports" })
+
+--generate doc
+vim.keymap.set("n", "<leader>gd", function()
+	require("neogen").generate()
+end, { desc = "Generate documentation" })
+
+--goto defination
+vim.keymap.set("n", "gd", vim.lsp.buf.definition, {
+	desc = "Go to Definition",
+})

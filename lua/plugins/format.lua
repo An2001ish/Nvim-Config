@@ -15,7 +15,7 @@ return {
 					html = { "prettier" },
 					json = { "prettier" },
 					markdown = { "prettier" },
-					python = { "black" },
+					python = { "ruff_format", "ruff_organize_imports" },
 					lua = { "stylua" },
 				},
 

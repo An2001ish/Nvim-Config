@@ -6,21 +6,22 @@ return {
 			"MunifTanjim/nui.nvim",
 			"rcarriga/nvim-notify",
 		},
-		-- config = function()
-		-- 	require("noice").setup({
-		-- 		cmdline = {
-		-- 			enabled = false,
-		-- 		},
-		-- 	})
-		-- end,
 		opts = {
+			routes = {
+				{
+					filter = {
+						event = "notify",
+						find = "No information available",
+					},
+					opts = { skip = true },
+				},
+			},
+
 			lsp = {
-				-- Improve hover documentation
 				hover = {
 					enabled = true,
 				},
 
-				-- Improve signature help
 				signature = {
 					enabled = true,
 				},
