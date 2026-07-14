@@ -57,6 +57,10 @@ return {
 				capabilities = capabilities,
 			})
 
+			vim.lsp.config("sqls", {
+				capabilities = capabilities,
+			})
+
 			vim.lsp.enable({
 				"lua_ls",
 				"ts_ls",
@@ -66,6 +70,7 @@ return {
 				"emmet_ls",
 				"cssls",
 				"html",
+				"sqls",
 			})
 		end,
 	},

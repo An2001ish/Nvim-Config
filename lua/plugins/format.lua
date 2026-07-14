@@ -17,12 +17,11 @@ return {
 					markdown = { "prettier" },
 					python = { "ruff_format", "ruff_organize_imports" },
 					lua = { "stylua" },
+					sql = { "sqlfluff" },
 				},
 
-				javascript = { "prettier" },
-
 				format_on_save = {
-					timeout_ms = 500,
+					timeout_ms = 3000,
 				},
 			})
 

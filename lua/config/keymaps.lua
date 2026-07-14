@@ -81,3 +81,16 @@ end, { desc = "Generate documentation" })
 vim.keymap.set("n", "gd", vim.lsp.buf.definition, {
 	desc = "Go to Definition",
 })
+
+--Dadbod
+vim.keymap.set("n", "<leader>du", "<cmd>DBUIToggle<CR>", {
+	desc = "Toggle Dadbod UI",
+})
+
+vim.keymap.set("n", "<leader>df", "<cmd>DBUIFindBuffer<CR>", {
+	desc = "Find DB Buffer",
+})
+
+vim.keymap.set("n", "<leader>da", "<cmd>DBUIAddConnection<CR>", {
+	desc = "Add DB Connection",
+})

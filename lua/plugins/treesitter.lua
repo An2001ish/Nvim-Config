@@ -11,7 +11,19 @@ return {
 		end
 
 		ts.setup({
-			ensure_installed = { "javascript", "typescript", "lua", "html", "css", "tsx", "jsx", "python", "cpp" },
+			ensure_installed = {
+				"javascript",
+				"typescript",
+				"lua",
+				"html",
+				"css",
+				"tsx",
+				"jsx",
+				"python",
+				"cpp",
+				"sql",
+				"jinja",
+			},
 
 			highlight = {
 				enable = true,
